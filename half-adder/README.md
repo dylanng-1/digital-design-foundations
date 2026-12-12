@@ -26,4 +26,6 @@ All four binary input combinations passed. This is a transcription of the observ
 
 Created with tutor assistance. Earlier missing semicolons caused syntax errors. A missing half_adder module caused an elaboration error; including both modules fixed it. The reconstructed testbench was provided after the earlier code was lost.
 
-Intentional-bug exercise remains pending: replace XOR (^) with OR (|), confirm the 11 case fails, then restore XOR and rerun all four checks. No FPGA or fabricated chip implementation is claimed.
+Intentional-bug exercise completed with guidance on December 12, 2026: the student confirmed a failing run after replacing XOR (^) with OR (|), then confirmed all four checks passed after restoring XOR. These follow-up runs were student-reported, not independently observed or supplied as screenshots. OR differs from XOR when both inputs are 1: it incorrectly produces sum=1 instead of sum=0. The circuit committed here retains XOR.
+
+Topic 2 (guided half-adder simulation and verification) is complete. Next topic: a 2:1 multiplexer and its eight input/select combinations. Independent design and testbench writing remain skills to develop. No FPGA or fabricated chip implementation is claimed.
